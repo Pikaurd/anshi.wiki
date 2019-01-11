@@ -28,6 +28,12 @@ field也是key，存储的内容为一个订阅列表，有了订阅列表才好
 subscriber自己有取消订阅以及反注册的职责
 特别的：可能有一个subscriber订阅多个field，所以实际通知那一级应该有一个去重机制
 
+##### Field
+Field可以是scalar类型，也可以是另一个model，与GraphQL里面的Field是一个东西，但是分开实现，方便后期迁移GraphQL服务器
+scalar类型的话直接注册回调到对应的表里，model的话就应该渗透进去注册到相应的scalar对应的回调列表中
+
+属性为：类型、标识符
+
 
 #### Query绑定
 再收到Query之后，解析出对应的字段之后，把生成的解析器注册到上述HashTable中，解析器的构造以及工作机制领述
