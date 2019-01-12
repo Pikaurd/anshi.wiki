@@ -54,6 +54,9 @@ Mutation作为一个修改动作不需要进行注册，但是它需要修改的
 #### schema
 提供完整的schema可供查询 [schema](https://facebook.github.io/graphql/June2018/#sec-Schema)
 
+计划使用[现成的](https://github.com/angel-dart/graphql/tree/master/graphql_schema)库来进行描述。
+考虑使用/定义方进行schema描述，并注册。或者单个模型进行与Query以及Mutation分别注册。（与Field进行协同描述）
+
 ### 本地数据库
 本地数据库可以类比[relay](https://facebook.github.io/relay/docs)的store
 
