@@ -49,8 +49,8 @@ Mutation作为一个修改动作不需要进行注册，但是它需要修改的
 包括本地GraphQL server 以及 真实本地数据库（内存中或者持久化的内容[接口])
 
 ### Stream管理方案
-准备主体参考React的HOC(https://reactjs.org/docs/higher-order-components.html)方式，传入一个Widget，返回另一个Container带着传入Widget实现功能。
-同时，Container里面的StreamController的释放参考[Bloc](https://medium.com/flutter-community/reactive-programming-streams-bloc-6f0d2bd2d248)
+准备主体参考React的[HOC](https://reactjs.org/docs/higher-order-components.html)方式，传入一个Widget，返回另一个Container带着传入Widget实现功能。
+同时，Container里面的StreamController的释放参考[这个Bloc文章](https://medium.com/flutter-community/reactive-programming-streams-bloc-6f0d2bd2d248)
 
 ### GraphQL server
 由于通讯方式选择的是GraphQL, Flutter上也没有relay的实现，所以不管服务端是否支持GraphQL我们需要自己实现一个GraphQL server的职责
