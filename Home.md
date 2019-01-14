@@ -42,7 +42,7 @@ scalar类型的话直接注册回调到对应的表里，model的话就应该渗
 Mutation作为一个修改动作不需要进行注册，但是它需要修改的字段更新之后，应由模型的更新机制通知subscription manager
 
 #### Subscription
-未实现
+使用Query类似的行为进行注册，具体细节待完善
 
 
 ## 本地存储
