@@ -2,6 +2,9 @@ Welcome to the anshi wiki!
 
 持续更新中……
 
+### 关于Relay
+本来是Widget渲染部分计划照着Relay复制出来一个版本, 奈何relay太复杂，已放弃……
+
 ### 数据模型端通讯机制说明
 #### 数据模型
 所有的模型类都实现一个接口，包含`update`以及`notify`方法，update签名如下
